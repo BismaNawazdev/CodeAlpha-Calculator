@@ -50,14 +50,6 @@ Calculator/
 * Use **DEL** or **Backspace** to remove the last entered character.
 * If an invalid expression is entered, the calculator displays an **Error** message and automatically clears the screen after one second.
 
-## 📸 Preview
-
-Add a screenshot of your calculator here.
-
-```text
-images/calculator-preview.png
-```
-
 ## 📚 Learning Outcomes
 
 This project helped me improve my understanding of:
@@ -75,7 +67,7 @@ This project helped me improve my understanding of:
 1. Clone this repository.
 
 ```bash
-git clone https://github.com/your-username/calculator.git
+git clone https://github.com/BismaNawazdev/CodeAlpha-Calculator.git
 ```
 
 2. Open the project folder.
@@ -95,7 +87,7 @@ No installation or additional libraries are required.
 
 ## 👨‍💻 Author
 
-**Your Name**
+**Bisma Nawaz**
 
 Front-End Developer
 
